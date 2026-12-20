@@ -1,4 +1,4 @@
-name: Refresh contribution snake
+name: Refresh profile activity
 
 on:
   workflow_dispatch:
@@ -6,7 +6,7 @@ on:
     - cron: '23 4 * * *'
   push:
     branches: [main]
-    paths: ['.github/workflows/contribution-snake.yml']
+    paths: ['.github/workflows/contribution-snake.yml', 'scripts/profile_stats.py']
 
 permissions:
   contents: write
@@ -34,18 +34,24 @@ jobs:
             assets/snake.svg?palette=github-light&color_snake=#0891b2
             assets/snake-dark.svg?palette=github-dark&color_snake=#22d3ee
 
-      - name: Publish refreshed animations
+      - name: Generate GitHub activity dashboard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile_stats.py
+
+      - name: Publish refreshed profile activity
         shell: bash
         run: |
           test -s assets/snake.svg
           test -s assets/snake-dark.svg
+          test -s assets/github-dashboard.svg
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/snake.svg assets/snake-dark.svg
+          git add assets/snake.svg assets/snake-dark.svg assets/github-dashboard.svg
           if git diff --cached --quiet; then
             echo "Animations are already up to date."
             exit 0
           fi
-          git commit -m "Refresh contribution snake"
+          git commit -m "Refresh public profile activity"
           git pull --rebase origin main
           git push origin HEAD:main
