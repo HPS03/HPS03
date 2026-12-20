@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="252" viewBox="0 0 1000 252" role="img" aria-labelledby="t d">
+<title id="t">Hitesh Pratap Singh — Software Developer</title><desc id="d">Java, Spring Boot and React developer with a focus on secure, reliable systems.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#142c49"/></linearGradient>
+  <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7299c5" stroke-opacity=".13"/></pattern>
+  <clipPath id="frame"><rect width="1000" height="252" rx="18"/></clipPath>
+  <clipPath id="typing"><rect width="0" height="26" x="49" y="151"><animate attributeName="width" values="0;430;430;0" keyTimes="0;0.27;0.88;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="252" fill="url(#bg)"/>
+<rect width="1000" height="252" fill="url(#grid)"/>
+<path d="M0 247H1000" stroke="url(#accent)" stroke-width="5"/>
+<path d="M712 37L778 77 845 37 913 77 979 37M712 37V115L778 155 845 115 913 155 979 115V37M778 77V155M845 37V115M913 77V155M712 115L778 195 845 155 913 195 979 115" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity=".37"/>
+<g fill="#34d9ed">
+  <circle cx="712" cy="37" r="4"/><circle cx="778" cy="77" r="4"/><circle cx="845" cy="37" r="4"/><circle cx="913" cy="77" r="5"/><circle cx="979" cy="37" r="3"/>
+  <circle cx="712" cy="115" r="4"/><circle cx="845" cy="115" r="5"/><circle cx="913" cy="155" r="4"/><circle cx="778" cy="195" r="4"/><circle cx="913" cy="195" r="3"/>
+  <circle r="5" fill="#a5f3fc"><animateMotion path="M712 37L778 77 845 37 913 77 979 37 979 115 913 195" dur="6s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="49" y="39" width="49" height="4" rx="2" fill="url(#accent)"/>
+<text x="49" y="67" fill="#93c5fd" font-family="monospace" font-size="15" letter-spacing="2">HPS03 / DEVELOPER PROFILE</text>
+<text x="49" y="121" fill="#f1f5f9" font-family="'Segoe UI',Arial,sans-serif" font-size="49" font-weight="700" letter-spacing="-1.6">Hitesh Pratap Singh</text>
+<text x="49" y="145" fill="#cbd5e1" font-family="'Segoe UI',Arial,sans-serif" font-size="17">Software Developer · M.Tech CSE (WNC), 2027</text>
+<text x="49" y="171" fill="#67e8f9" font-family="monospace" font-size="19" font-weight="bold" clip-path="url(#typing)">Java / Spring Boot / React / DSA</text>
+<text x="49" y="211" fill="#cbd5e1" font-family="'Segoe UI',Arial,sans-serif" font-size="16">Building secure, reliable applications — one problem at a time.</text>
+</g></svg>
