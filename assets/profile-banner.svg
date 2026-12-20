@@ -5,7 +5,7 @@
   <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
   <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7299c5" stroke-opacity=".13"/></pattern>
   <clipPath id="frame"><rect width="1000" height="252" rx="18"/></clipPath>
-  <clipPath id="typing"><rect width="0" height="26" x="49" y="151"><animate attributeName="width" values="0;430;430;0" keyTimes="0;0.27;0.88;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="typing"><rect width="430" height="26" x="49" y="151"><animate attributeName="width" values="0;430;430;0" keyTimes="0;0.27;0.88;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
 </defs>
 <g clip-path="url(#frame)">
 <rect width="1000" height="252" fill="url(#bg)"/>
@@ -20,7 +20,7 @@
 <rect x="49" y="39" width="49" height="4" rx="2" fill="url(#accent)"/>
 <text x="49" y="67" fill="#93c5fd" font-family="monospace" font-size="15" letter-spacing="2">HPS03 / DEVELOPER PROFILE</text>
 <text x="49" y="121" fill="#f1f5f9" font-family="'Segoe UI',Arial,sans-serif" font-size="49" font-weight="700" letter-spacing="-1.6">Hitesh Pratap Singh</text>
-<text x="49" y="145" fill="#cbd5e1" font-family="'Segoe UI',Arial,sans-serif" font-size="17">Software Developer · M.Tech CSE (WNC), 2027</text>
+<text x="49" y="145" fill="#cbd5e1" font-family="'Segoe UI',Arial,sans-serif" font-size="17">Software Developer · M.Tech (Wireless Networks &amp; Computing), 2027</text>
 <text x="49" y="171" fill="#67e8f9" font-family="monospace" font-size="19" font-weight="bold" clip-path="url(#typing)">Java / Spring Boot / React / DSA</text>
 <text x="49" y="211" fill="#cbd5e1" font-family="'Segoe UI',Arial,sans-serif" font-size="16">Building secure, reliable applications — one problem at a time.</text>
 </g></svg>
