@@ -88,15 +88,13 @@ My M.Tech thesis focuses on jointly optimizing DAG task scheduling and blockchai
 ## GitHub activity
 
 <div align="center">
-  <a href="https://github.com/HPS03"><img width="52%" alt="GitHub public statistics" src="https://github-readme-stats.vercel.app/api?username=HPS03&show_icons=true&hide_rank=true&theme=transparent&title_color=0891b2&icon_color=0891b2&border_color=64748b" /></a>
-  <a href="https://github.com/HPS03?tab=repositories"><img width="43%" alt="Public repository language breakdown" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HPS03&layout=compact&theme=transparent&title_color=0891b2&border_color=64748b&langs_count=6" /></a>
-  <a href="https://github.com/HPS03"><img width="95%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=HPS03&theme=github-dark-blue&hide_border=true" /></a>
+  <a href="https://github.com/HPS03"><img width="100%" alt="Public GitHub activity statistics, contribution streaks and language breakdown" src="assets/github-dashboard.svg" /></a>
 </div>
 
 <details>
-<summary>About the activity cards</summary>
+<summary>About the activity dashboard</summary>
 
-The cards use public GitHub data and may be cached by the external statistics services. Repository language percentages reflect code volume, not proficiency.
+The dashboard is generated daily using GitHub API data, directly in this repository. Contribution and streak counts cover the contribution calendar's past-year window. Language percentages reflect code volume, not proficiency.
 
 </details>
 
