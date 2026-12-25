@@ -2,6 +2,7 @@
   <img src="assets/profile-banner.svg" width="100%" alt="Hitesh Pratap Singh — Software Developer, M.Tech 2027" />
 
   <a href="#featured-projects"><img src="https://img.shields.io/badge/Featured_Projects-0e7490?style=for-the-badge&logo=github&logoColor=white" alt="Featured projects"/></a>
+  <a href="#open-source-contributions"><img src="https://img.shields.io/badge/Open_Source-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Open source contributions"/></a>
   <a href="#research"><img src="https://img.shields.io/badge/Research-1d4ed8?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Research"/></a>
   <a href="https://github.com/HPS03?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-334155?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/></a>
 </div>
@@ -32,6 +33,12 @@ I'm an M.Tech student at **ABV-IIITM Gwalior (2025–2027)**, focused on Java fu
 <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,maven,aws" alt="Docker, Git, GitHub, GitHub Actions, Maven, AWS" />
 
 </div>
+
+## Open source contributions
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [**Spring Check**](https://github.com/Siddardha-CH/spring-check) | Added the `show-sql` rule to detect enabled SQL logging in Spring Boot properties and YAML configuration files, including profile-specific files. Added 17 targeted tests and documentation; 395 local checks passed. AI-assisted implementation, disclosed in the PR. | [Merged PR #92](https://github.com/Siddardha-CH/spring-check/pull/92) · Dec 2026 |
 
 ## Featured projects
 
