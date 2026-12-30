@@ -8,7 +8,7 @@
 <text x="506" y="40" font-size="21" font-weight="700" fill="#67e8f9">Repository languages</text>
 <rect x="28" y="58" width="140" height="76" rx="9" fill="#132238" stroke="#243b53"/>
 <text x="41" y="82" font-size="12" fill="#cbd5e1">Contributions</text>
-<text x="41" y="114" font-size="26" font-weight="700" fill="#f1f5f9">128</text>
+<text x="41" y="114" font-size="26" font-weight="700" fill="#f1f5f9">130</text>
 <rect x="180" y="58" width="140" height="76" rx="9" fill="#132238" stroke="#243b53"/>
 <text x="193" y="82" font-size="12" fill="#cbd5e1">Public repos</text>
 <text x="193" y="114" font-size="26" font-weight="700" fill="#f1f5f9">15</text>
@@ -17,38 +17,38 @@
 <text x="345" y="114" font-size="26" font-weight="700" fill="#f1f5f9">0</text>
 <rect x="28" y="145" width="140" height="76" rx="9" fill="#132238" stroke="#243b53"/>
 <text x="41" y="169" font-size="12" fill="#cbd5e1">Current streak</text>
-<text x="41" y="201" font-size="26" font-weight="700" fill="#f1f5f9">14 days</text>
+<text x="41" y="201" font-size="26" font-weight="700" fill="#f1f5f9">15 days</text>
 <rect x="180" y="145" width="140" height="76" rx="9" fill="#132238" stroke="#243b53"/>
 <text x="193" y="169" font-size="12" fill="#cbd5e1">Longest streak</text>
-<text x="193" y="201" font-size="26" font-weight="700" fill="#f1f5f9">14 days</text>
+<text x="193" y="201" font-size="26" font-weight="700" fill="#f1f5f9">15 days</text>
 <rect x="332" y="145" width="140" height="76" rx="9" fill="#132238" stroke="#243b53"/>
 <text x="345" y="169" font-size="12" fill="#cbd5e1">Days active</text>
-<text x="345" y="201" font-size="26" font-weight="700" fill="#f1f5f9">22</text>
+<text x="345" y="201" font-size="26" font-weight="700" fill="#f1f5f9">23</text>
 <text x="28" y="249" font-size="12" fill="#94a3b8">Contributions &amp; streaks: past year · Repositories &amp; stars: public</text>
-<rect x="506.00" y="58" width="179.18" height="12" fill="#22d3ee"/>
-<rect x="685.18" y="58" width="79.49" height="12" fill="#60a5fa"/>
-<rect x="764.67" y="58" width="66.67" height="12" fill="#818cf8"/>
-<rect x="831.35" y="58" width="39.29" height="12" fill="#34d399"/>
-<rect x="870.63" y="58" width="38.01" height="12" fill="#fbbf24"/>
-<rect x="908.64" y="58" width="19.36" height="12" fill="#94a3b8"/>
+<rect x="506.00" y="58" width="183.93" height="12" fill="#22d3ee"/>
+<rect x="689.93" y="58" width="77.38" height="12" fill="#60a5fa"/>
+<rect x="767.31" y="58" width="64.90" height="12" fill="#818cf8"/>
+<rect x="832.21" y="58" width="38.93" height="12" fill="#34d399"/>
+<rect x="871.13" y="58" width="36.99" height="12" fill="#fbbf24"/>
+<rect x="908.13" y="58" width="19.87" height="12" fill="#94a3b8"/>
 <circle cx="512" cy="91" r="5" fill="#22d3ee"/>
 <text x="524" y="96" font-size="15" fill="#e2e8f0">Java</text>
-<text x="928" y="96" font-size="15" fill="#e2e8f0" text-anchor="end">42.5%</text>
+<text x="928" y="96" font-size="15" fill="#e2e8f0" text-anchor="end">43.6%</text>
 <circle cx="512" cy="117" r="5" fill="#60a5fa"/>
 <text x="524" y="122" font-size="15" fill="#e2e8f0">Python</text>
-<text x="928" y="122" font-size="15" fill="#e2e8f0" text-anchor="end">18.8%</text>
+<text x="928" y="122" font-size="15" fill="#e2e8f0" text-anchor="end">18.3%</text>
 <circle cx="512" cy="143" r="5" fill="#818cf8"/>
 <text x="524" y="148" font-size="15" fill="#e2e8f0">Jupyter Notebook</text>
-<text x="928" y="148" font-size="15" fill="#e2e8f0" text-anchor="end">15.8%</text>
+<text x="928" y="148" font-size="15" fill="#e2e8f0" text-anchor="end">15.4%</text>
 <circle cx="512" cy="169" r="5" fill="#34d399"/>
 <text x="524" y="174" font-size="15" fill="#e2e8f0">JavaScript</text>
-<text x="928" y="174" font-size="15" fill="#e2e8f0" text-anchor="end">9.3%</text>
+<text x="928" y="174" font-size="15" fill="#e2e8f0" text-anchor="end">9.2%</text>
 <circle cx="512" cy="195" r="5" fill="#fbbf24"/>
 <text x="524" y="200" font-size="15" fill="#e2e8f0">TypeScript</text>
-<text x="928" y="200" font-size="15" fill="#e2e8f0" text-anchor="end">9.0%</text>
+<text x="928" y="200" font-size="15" fill="#e2e8f0" text-anchor="end">8.8%</text>
 <circle cx="512" cy="221" r="5" fill="#94a3b8"/>
 <text x="524" y="226" font-size="15" fill="#e2e8f0">Other</text>
-<text x="928" y="226" font-size="15" fill="#e2e8f0" text-anchor="end">4.6%</text>
+<text x="928" y="226" font-size="15" fill="#e2e8f0" text-anchor="end">4.7%</text>
 <text x="506" y="249" font-size="12" fill="#94a3b8">Code bytes in owned, non-fork public repositories; excludes profile repo.</text>
-<text x="28" y="275" font-size="11" fill="#94a3b8">Refreshed 2026-12-29 UTC · GitHub API</text>
+<text x="28" y="275" font-size="11" fill="#94a3b8">Refreshed 2026-12-30 UTC · GitHub API</text>
 </g></svg>
