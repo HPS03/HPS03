@@ -17,7 +17,7 @@
 <text x="345" y="114" font-size="26" font-weight="700" fill="#f1f5f9">0</text>
 <rect x="28" y="145" width="140" height="76" rx="9" fill="#132238" stroke="#243b53"/>
 <text x="41" y="169" font-size="12" fill="#cbd5e1">Current streak</text>
-<text x="41" y="201" font-size="26" font-weight="700" fill="#f1f5f9">15 days</text>
+<text x="41" y="201" font-size="26" font-weight="700" fill="#f1f5f9">0 days</text>
 <rect x="180" y="145" width="140" height="76" rx="9" fill="#132238" stroke="#243b53"/>
 <text x="193" y="169" font-size="12" fill="#cbd5e1">Longest streak</text>
 <text x="193" y="201" font-size="26" font-weight="700" fill="#f1f5f9">15 days</text>
@@ -50,5 +50,5 @@
 <text x="524" y="226" font-size="15" fill="#e2e8f0">Other</text>
 <text x="928" y="226" font-size="15" fill="#e2e8f0" text-anchor="end">4.7%</text>
 <text x="506" y="249" font-size="12" fill="#94a3b8">Code bytes in owned, non-fork public repositories; excludes profile repo.</text>
-<text x="28" y="275" font-size="11" fill="#94a3b8">Refreshed 2026-12-31 UTC · GitHub API</text>
+<text x="28" y="275" font-size="11" fill="#94a3b8">Refreshed 2027-01-01 UTC · GitHub API</text>
 </g></svg>
